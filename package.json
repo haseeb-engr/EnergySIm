@@ -1,0 +1,52 @@
+{
+  "name": "energysim",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Desktop energy management simulation game — balance power sources, production, cost, and emissions",
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/EnergySim.git"
+  },
+  "keywords": [
+    "energy-simulation",
+    "tauri",
+    "react",
+    "typescript",
+    "educational-game",
+    "desktop-app"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "build:app": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "release:win": "tauri build --bundles nsis"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^1.5.3",
+    "framer-motion": "^10.16.16",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^1.5.11",
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@typescript-eslint/eslint-plugin": "^6.14.0",
+    "@typescript-eslint/parser": "^6.14.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "eslint": "^8.55.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.5",
+    "sharp": "^0.34.5",
+    "typescript": "^5.2.2",
+    "vite": "^5.0.8"
+  }
+}
